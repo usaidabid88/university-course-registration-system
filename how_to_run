@@ -1,0 +1,35 @@
+HOW TO RUN
+==========
+
+1) Load the database (MySQL command line or Workbench). Run BOTH scripts:
+
+        SOURCE D:/DBS/DBS2/sql/database.sql;
+        SOURCE D:/DBS/DBS2/sql/sample_data.sql;
+
+2) If your MySQL password is different, edit src/db/DBConnection.java and set
+   USERNAME / PASSWORD.
+
+3a) EASIEST (Windows): double-click  run.bat
+
+3b) Or manually, in a terminal inside this folder:
+
+        mkdir -p out
+        find src -name "*.java" > out/sources.txt
+        javac -encoding UTF-8 -cp "lib/mysql-connector-j-26.7.0.jar;lib/flatlaf-3.5.4.jar" -d out @out/sources.txt
+
+    then
+
+        java --enable-native-access=ALL-UNNAMED -cp "out;lib/mysql-connector-j-26.7.0.jar;lib/flatlaf-3.5.4.jar" app.Main
+
+(Linux/Mac: use ":" instead of ";" in the classpath.)
+
+LOGINS
+------
+
+Admin portal:      admin   / admin123
+Student portal:    aarav   / pass123
+                   diya    / pass123
+                   rohan   / pass123
+                   sneha   / pass123
+
+Click a sidebar item to open it; you will be asked to log in if needed.

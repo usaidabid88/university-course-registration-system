@@ -1,0 +1,13 @@
+# Build output
+out/
+*.class
+
+# Local tool settings
+.claude/
+
+# Internal session notes (kept locally only, never published)
+docs/HANDOFF.md
+
+# OS junk
+Thumbs.db
+.DS_Store
